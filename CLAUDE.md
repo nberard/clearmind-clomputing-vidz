@@ -15,3 +15,9 @@ Ce sont les comptes où les créations sont publiées : tenir compte de leur ton
 ## Réponses
 
 Réponses courtes : je lis souvent sur téléphone (Pixel 7), deux ou trois écrans au maximum.
+
+## Questions
+
+Quand tu as besoin d'une décision de ma part, pose-la en QCM (outil AskUserQuestion) :
+2 à 4 options courtes, ta recommandation en premier. Question ouverte seulement si aucune
+option ne s'impose. Pour les choix évidents, décide toi-même et dis-le en une ligne.
